@@ -18,6 +18,11 @@ Tests with my own photos:
 | Creamer can | metal | metal | 97.1% |
 | Water bottle | plastic | plastic | 98.5% |
 | Lined paper | paper | cardboard | 84.8% |
+| Straw | trash | cardboard | 48.9% |
+| Bottle box | cardboard | cardboard | 92.1% |
+| Chili sauce bottle | glass | glass | 33.1% |
+
+4 of 6 correct, one item per class. The last three tests were run after retraining the model.
 
 ## What I learned
 - Freezing the pretrained layers made a big difference. Without it, validation accuracy stayed around 20–40%.
@@ -25,7 +30,6 @@ Tests with my own photos:
 
 ## Future work
 - Add more photos of local waste
-- Test all six classes with real items
-
+-  Test more items per class, especially paper, glass and trash
 ## How to run
 Open the notebook in Google Colab, use a T4 GPU and run the cells one by one.
